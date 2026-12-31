@@ -29,7 +29,19 @@ Six sanitized case studies on operational trade-offs, multi-tenant isolation, da
 
 - [Case study collection and ADRs](https://github.com/fadyy2k/engineering-case-studies)
 
-### 03 · Practical DevSecOps & infrastructure labs
+### 03 · Security & reliability assurance labs
+
+Four independently shareable engineering labs, backed by reproducible local test suites and synthetic evidence.
+
+| **Release governance** | **Zero Trust assurance** |
+| --- | --- |
+| [Rollback-first release gate](https://github.com/fadyy2k/rollback-first-release-gate-lab)<br>Release decisions, verification gates and rollback readiness.<br>**47 distinct tests** | [Zero Trust policy assurance](https://github.com/fadyy2k/zero-trust-policy-assurance-lab)<br>Policy boundaries and repeatable authorization checks.<br>**48 distinct tests** |
+| **Cloud delivery** | **Disaster recovery** |
+| [Cloud cutover & hybrid CD](https://github.com/fadyy2k/cloud-cutover-hybrid-cd-lab)<br>Migration gates, deployment safeguards and cutover validation.<br>**45 distinct tests** | [Backup & restore evidence](https://github.com/fadyy2k/backup-restore-evidence-lab)<br>Backup integrity, restore validation and recovery acceptance.<br>**41 distinct tests** |
+
+**181 distinct tests across four reference labs.** Results reflect synthetic lab scenarios, not production deployments, customer data or production security guarantees.
+
+### 04 · Practical DevSecOps & infrastructure labs
 
 | Public reference | Engineering focus |
 | --- | --- |
