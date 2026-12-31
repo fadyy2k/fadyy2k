@@ -1,112 +1,65 @@
-<!-- FADY // MISSION CONTROL -->
-<div align="center">
+<!-- Fady Mounir | executive engineering identity 2027 V2 -->
+<img src="./assets/fady-identity-2027-v2.svg" width="100%" alt="Fady Mounir — IT &amp; Security Manager. Cloud Infrastructure, DevSecOps. Build secure. Run reliably. Recover with confidence." />
 
-<img src="./assets/fady-mission-hero.svg?v=6" width="100%" alt="Fady Zaghloul: personal mission-control banner, with an animated network orbit" />
+IT & Security Manager with **11+ years of experience** across IT infrastructure, cloud operations, systems engineering and cybersecurity. I focus on secure delivery, operational reliability and disaster recovery, with a practical bias toward automation, evidence and rollback.
 
-<br>
+**[Engineering portfolio](https://fadyy2k.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/fady-mounir-601331b6/)** · **[Credly](https://www.credly.com/users/fady-mounir-zaghloul)**
 
-<img src="./assets/coding.gif" width="58%" alt="Original animated coding GIF, preserved" />
 
-<br>
+## How I approach the work
 
-<sub>Me, when the logs finally make sense. 😎</sub>
+<img src="./assets/fady-operating-principles-v2.svg" width="100%" alt="Build: architecture and automation. Secure: controls and evidence. Recover: reliability and rollback." />
 
-<br>
-
-<!-- 2 x 2 layout keeps link labels and individual animated icons legible at GitHub's README width. -->
-<table>
-  <tr>
-    <td width="50%"><a href="https://fadyy2k.github.io/portfolio/"><img src="./assets/fady-link-portfolio.svg?v=6" width="100%" alt="Portfolio — discover the work" /></a></td>
-    <td width="50%"><a href="https://github.com/fadyy2k/engineering-case-studies"><img src="./assets/fady-link-cases.svg?v=6" width="100%" alt="Engineering case studies — real-world projects" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://www.linkedin.com/in/fady-mounir-601331b6/"><img src="./assets/fady-link-linkedin.svg?v=6" width="100%" alt="LinkedIn — connect with Fady" /></a></td>
-    <td width="50%"><a href="https://www.credly.com/users/fady-mounir-zaghloul"><img src="./assets/fady-link-credly.svg?v=6" width="100%" alt="Credly — verified credentials" /></a></td>
-  </tr>
-</table>
-
-<br>
-
-<img src="./assets/fady-human-tech-strip.svg?v=7" width="100%" alt="Dark neon Engine Room panel with Platform, Automation, Observability and Resilience, matching the Fady Zaghloul hero" />
-
-<br>
-
-*My kind of fun? Turning "it works on my machine" into "we can deploy it, secure it and recover it."* ☕
-
-</div>
+My kind of engineering: turning complicated systems into calm operations. Architecture should be explainable, security should be testable, and recovery should be rehearsed.
 
 ---
 
-<div align="center">
+## Selected engineering work
 
-<img src="./assets/fady-control-panel.svg?v=6" width="100%" alt="Animated How My Brain Works mission-control panel: Build, Secure and Recover" />
+### 01 · Platform engineering — AWS EKS / GitOps reference
 
-</div>
+An infrastructure-as-code reference for Kubernetes platform architecture, GitOps delivery, supply-chain security, admission policy, observability and recovery readiness.
 
----
+- **Evidence:** documented historical local Kubernetes (kind) runtime checks and public CI workflows. AWS resources were not provisioned.
+- [Source and architecture](https://github.com/fadyy2k/platform-engineering-eks-gitops) · [Local runtime evidence](https://fadyy2k.github.io/platform-engineering-eks-gitops/LOCAL_RUNTIME/) · [CI workflows](https://github.com/fadyy2k/platform-engineering-eks-gitops/actions)
 
-### `01 // THE MAIN QUEST` &nbsp; 🚀
+### 02 · Engineering case studies
 
-<a href="https://github.com/fadyy2k/platform-engineering-eks-gitops">
-  <img src="./assets/fady-feature-platform.svg" width="100%" alt="Open the flagship platform project: GitOps, security and reliability architecture" />
-</a>
+Six sanitized case studies on operational trade-offs, multi-tenant isolation, database replication, migrations, observability, identity hardening and AI-platform boundaries. They describe engineering decisions and validation approaches, not copies of proprietary systems.
 
-**[See the architecture](https://fadyy2k.github.io/platform-engineering-eks-gitops/)** &nbsp; · &nbsp; **[View real test evidence](https://fadyy2k.github.io/platform-engineering-eks-gitops/LOCAL_RUNTIME/)** &nbsp; · &nbsp; **[Explore v0.7.1](https://github.com/fadyy2k/platform-engineering-eks-gitops/releases/tag/v0.7.1)**
+- [Case study collection and ADRs](https://github.com/fadyy2k/engineering-case-studies)
 
-<sub>✓ Historical local Kubernetes runtime tests and public CI &nbsp; / &nbsp; ⏳ AWS provisioning not performed. The temporary local lab was removed after testing.</sub>
+### 03 · Practical DevSecOps & infrastructure labs
 
----
-
-### `02 // SIDE QUESTS` &nbsp; 🕹️
-
-<table>
-  <tr>
-    <td width="33%"><a href="https://github.com/fadyy2k/depi-mind-app-v2"><img src="./assets/fady-card-mind.svg?v=5" width="100%" alt="MIND DevSecOps source repository" /></a></td>
-    <td width="33%"><a href="https://github.com/fadyy2k/depi-helloapp-infra-v2"><img src="./assets/fady-card-infra.svg?v=5" width="100%" alt="Terraform EKS infrastructure source repository" /></a></td>
-    <td width="34%"><a href="https://github.com/fadyy2k/notesapp-multi-ec2-ansible"><img src="./assets/fady-card-ops.svg?v=5" width="100%" alt="Multi-EC2 Ansible source repository" /></a></td>
-  </tr>
-</table>
-
-**Also on the bench:** [DevSecOps visual showcase](https://github.com/fadyy2k/depi-devsecops-showcase) &nbsp; · &nbsp; [Engineering lab roadmap](https://github.com/users/fadyy2k/projects/2)
+| Public reference | Engineering focus |
+| --- | --- |
+| [MIND DevSecOps](https://github.com/fadyy2k/depi-mind-app-v2) | Jenkins, container security, K3s, Argo CD and GitOps delivery |
+| [Terraform infrastructure](https://github.com/fadyy2k/depi-helloapp-infra-v2) | AWS networking, IAM, modular EKS infrastructure and infrastructure-as-code |
+| [Ansible automation](https://github.com/fadyy2k/notesapp-multi-ec2-ansible) | Multi-EC2 training lab, repeatable service configuration and verification |
+| [Visual DevSecOps showcase](https://github.com/fadyy2k/depi-devsecops-showcase) | Sanitized visual documentation of the MIND architecture and delivery pipeline |
 
 ---
 
-<div align="center">
+## Engineering priorities
 
-<img src="./assets/fady-proof-of-work.svg?v=6" width="100%" alt="Animated proof-of-work dashboard: seven platform phases, six sanitized engineering cases and two submitted upstream pull requests" />
+- **Cloud & infrastructure:** AWS, OCI, Linux, Docker, Proxmox, hybrid infrastructure and infrastructure-as-code.
+- **DevSecOps:** CI/CD, GitHub Actions, Jenkins, GitOps, automated security checks and release governance.
+- **Security & reliability:** Zero Trust principles, identity controls, monitoring, incident response, backups and recovery validation.
 
-**[06 case studies](https://github.com/fadyy2k/engineering-case-studies)** &nbsp; ◆ &nbsp; **[Engineering delivery board](https://github.com/users/fadyy2k/projects/1)** &nbsp; ◆ &nbsp; **UPSTREAM:** [OpenCost #386](https://github.com/opencost/opencost-helm-chart/pull/386) · [Kyverno #2175](https://github.com/kyverno/website/pull/2175)
+## Credentials
 
-<sub>Upstream pull requests were submitted; their acceptance status is maintained on GitHub.</sub>
+- AWS Certified Solutions Architect – Associate — valid through November 2027.
+- AWS Certified Cloud Practitioner — valid through November 2027.
+- Additional learning includes Microsoft SC-100 and SC-200 training, Cisco networking and security coursework/badges, IBM cloud learning and Google IT Support.
 
-</div>
+[View verified credential badges](https://www.credly.com/users/fady-mounir-zaghloul).
 
----
+## Open source
 
-<div align="center">
+I document learning and submit changes upstream when relevant:
+[OpenCost #386](https://github.com/opencost/opencost-helm-chart/pull/386) · [Kyverno #2175](https://github.com/kyverno/website/pull/2175).
+These are submitted contributions; acceptance/merge status is shown on the respective GitHub pages.
 
-<img src="./assets/fady-tool-rack.svg?v=6" width="100%" alt="Brand-colored dark mission-control inventory of AWS, Terraform, Kubernetes, GitHub Actions, Linux, Argo CD, Prometheus, Grafana, Docker, Python, Ansible and PostgreSQL" />
+> **Publication boundary:** public repositories contain independently shareable reference implementations and sanitized evidence. Private operational data, proprietary source, credentials and sensitive implementation details are not published.
 
-</div>
-
-**BEYOND THE RACK** &nbsp; // &nbsp; VMware · Proxmox · OCI · Jenkins · Bash · Nginx · SQL Server · FortiGate · Microsoft Defender · CodeQL · Gitleaks · Cosign · Kyverno · Falco · Trivy · Tailscale
-
-**CREDENTIALS** &nbsp; // &nbsp; Microsoft SC-100 / SC-200 · AWS SAA-C03 / CLF-C02 · Cisco CCNA / CyberOps · IBM cloud tracks · Google IT Support &nbsp; ↗ &nbsp; [Verified credentials](https://www.credly.com/users/fady-mounir-zaghloul)
-
-**THE OPERATOR** &nbsp; // &nbsp; 12+ years across infrastructure, operations and security. Keeping business systems dependable, and publishing testable engineering evidence. &nbsp; ↗ &nbsp; [Engineering delivery](https://github.com/users/fadyy2k/projects/1)
-
----
-
-<div align="center">
-
-### `05 // STILL SHIPPING`
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=B491FF&center=true&vCenter=true&width=850&lines=Ship+it.+Secure+it.+Know+how+to+recover+it.;Make+the+complex+feel+simple.;Evidence+beats+beautiful+architecture+diagrams.)](https://git.io/typing-svg)
-
-<img src="https://streak-stats.demolab.com?user=fadyy2k&theme=github-dark-blue&hide_border=true&background=0d1117&ring=0ea5e9&fire=34d399&currStreakLabel=94a3b8&sideLabels=94a3b8&dates=475569" alt="GitHub contribution streak" />
-
-**[Portfolio](https://fadyy2k.github.io/portfolio/) &nbsp; / &nbsp; [Let's connect](https://www.linkedin.com/in/fady-mounir-601331b6/) &nbsp; / &nbsp; [See the work](https://github.com/fadyy2k?tab=repositories)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b66bff,50:34d6f6,100:0d1117&height=95&section=footer" width="100%" alt="Neon footer wave" />
-
-</div>
+**[Portfolio](https://fadyy2k.github.io/portfolio/)** · **[GitHub repositories](https://github.com/fadyy2k?tab=repositories)** · **[Connect on LinkedIn](https://www.linkedin.com/in/fady-mounir-601331b6/)**
